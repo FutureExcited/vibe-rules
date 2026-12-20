@@ -25,7 +25,7 @@ export default {
   bindings: {
     ASSETS: assets,
   },
-  url: true,
+  url: false,
 });
 
 // Create the zone
@@ -50,7 +50,6 @@ export const wwwDomain = await CustomDomain("vibe-rules-www-domain", {
 
 console.log({
   message: "Static site deployed successfully!",
-  workersUrl: worker.url,
   customDomain: "https://vibe-rules.com",
   wwwDomain: "https://www.vibe-rules.com",
   nameservers: zone.name_servers,
